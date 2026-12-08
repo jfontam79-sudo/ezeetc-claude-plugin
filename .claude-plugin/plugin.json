@@ -12,5 +12,5 @@
   "repository": "https://github.com/jfontam79-sudo/ezeetc-claude-plugin",
   "homepage": "https://www.ezeetc.com",
   "privacyPolicyUrl": "https://www.ezeetc.com/privacy",
-  "icon": "icon.png"
+  "icon": ".claude-plugin/icon.png"
 }
