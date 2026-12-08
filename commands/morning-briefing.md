@@ -1,9 +1,5 @@
 ---
 description: Get your morning TC briefing — transactions needing attention, upcoming deadlines, urgent emails
-allowed-tools:
-  - "mcp__plugin_ezeetc_ezeetc__get_daily_briefing"
-  - "mcp__plugin_ezeetc_ezeetc__get_email_summary"
-  - "mcp__plugin_ezeetc_ezeetc__list_active_transactions"
 ---
 
 # Morning Briefing

@@ -1,10 +1,5 @@
 ---
 description: Get a full status check on a specific transaction
-allowed-tools:
-  - "mcp__plugin_ezeetc_ezeetc__get_transaction_detail"
-  - "mcp__plugin_ezeetc_ezeetc__get_transaction_timeline"
-  - "mcp__plugin_ezeetc_ezeetc__check_envelope_status"
-  - "mcp__plugin_ezeetc_ezeetc__find_loan_officer"
 ---
 
 # Check Transaction
