@@ -7,38 +7,6 @@ description: >
   wire instructions, lender follow-ups, or any TC workflow task. Provides domain expertise
   in California real estate transaction coordination.
 version: 2.0.0
-allowed-tools:
-  - "mcp__plugin_ezeetc_ezeetc__get_transaction_status"
-  - "mcp__plugin_ezeetc_ezeetc__get_transaction_detail"
-  - "mcp__plugin_ezeetc_ezeetc__list_active_transactions"
-  - "mcp__plugin_ezeetc_ezeetc__get_transaction_timeline"
-  - "mcp__plugin_ezeetc_ezeetc__update_checklist"
-  - "mcp__plugin_ezeetc_ezeetc__get_daily_briefing"
-  - "mcp__plugin_ezeetc_ezeetc__list_escrows_by_date"
-  - "mcp__plugin_ezeetc_ezeetc__query_transactions"
-  - "mcp__plugin_ezeetc_ezeetc__get_email_summary"
-  - "mcp__plugin_ezeetc_ezeetc__get_email_detail"
-  - "mcp__plugin_ezeetc_ezeetc__draft_reply"
-  - "mcp__plugin_ezeetc_ezeetc__send_draft"
-  - "mcp__plugin_ezeetc_ezeetc__find_loan_officer"
-  - "mcp__plugin_ezeetc_ezeetc__find_loan_processor"
-  - "mcp__plugin_ezeetc_ezeetc__find_escrow_officer"
-  - "mcp__plugin_ezeetc_ezeetc__get_contact_info"
-  - "mcp__plugin_ezeetc_ezeetc__refresh_contacts"
-  - "mcp__plugin_ezeetc_ezeetc__send_disclosures"
-  - "mcp__plugin_ezeetc_ezeetc__send_purchase_contract"
-  - "mcp__plugin_ezeetc_ezeetc__send_counter_offer"
-  - "mcp__plugin_ezeetc_ezeetc__send_addendum"
-  - "mcp__plugin_ezeetc_ezeetc__check_envelope_status"
-  - "mcp__plugin_ezeetc_ezeetc__send_escrow_instructions"
-  - "mcp__plugin_ezeetc_ezeetc__open_escrow"
-  - "mcp__plugin_ezeetc_ezeetc__request_wire"
-  - "mcp__plugin_ezeetc_ezeetc__send_welcome"
-  - "mcp__plugin_ezeetc_ezeetc__follow_up_lender"
-  - "mcp__plugin_ezeetc_ezeetc__draft_email"
-  - "mcp__plugin_ezeetc_ezeetc__recover_missed_email"
-  - "mcp__plugin_ezeetc_ezeetc__add_buyer_email"
-  - "mcp__plugin_ezeetc_ezeetc__send_pending_draft"
 ---
 
 # EZeeTC Transaction Coordinator Assistant
