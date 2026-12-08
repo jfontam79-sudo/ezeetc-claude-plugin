@@ -1,0 +1,16 @@
+{
+  "name": "ezeetc",
+  "version": "3.0.0",
+  "displayName": "EZeeTC — Transaction Coordinator AI",
+  "description": "Your real-estate transaction coordinator inside Claude. Forward a purchase contract and EZeeTC opens the file, calculates every deadline (weekends and holidays handled), drafts the acceptance email and sends daily deadline alerts. Ask anything about your files, deadlines, contacts and next steps.",
+  "author": { "name": "Marseille Capital DBA EZeeTC", "email": "john@ezeetc.com", "url": "https://www.ezeetc.com" },
+  "license": "proprietary",
+  "keywords": ["transaction coordinator", "real estate", "escrow", "contract", "deadlines", "contingency", "closing", "realtor"],
+  "mcpServers": {
+    "ezeetc": { "type": "http", "url": "https://ezeetc-mcp-i7rvts7ntq-uw.a.run.app/mcp" }
+  },
+  "repository": "https://github.com/jfontam79-sudo/ezeetc-claude-plugin",
+  "homepage": "https://www.ezeetc.com",
+  "privacyPolicyUrl": "https://www.ezeetc.com/privacy",
+  "icon": "icon.png"
+}
